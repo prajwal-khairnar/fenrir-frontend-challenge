@@ -1,0 +1,146 @@
+/* ========================= */
+/* DASHBOARD WRAPPER */
+/* ========================= */
+
+.dashboard {
+  padding: 40px;
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  min-height: 100vh;
+  transition: all 0.3s ease;
+}
+
+/* Header with Toggle */
+
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 40px;
+}
+
+.dashboard h1 {
+  font-size: 42px;
+}
+
+/* ========================= */
+/* THEME TOGGLE BUTTON */
+/* ========================= */
+
+.theme-toggle {
+  padding: 8px 16px;
+  border-radius: 8px;
+  border: 1px solid var(--border-color);
+  background: var(--card-bg);
+  color: var(--text-primary);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.theme-toggle:hover {
+  background: var(--accent);
+  color: #fff;
+}
+
+/* ========================= */
+/* STATS SECTION */
+/* ========================= */
+
+.stats-container {
+  display: flex;
+  gap: 30px;
+  margin-bottom: 50px;
+  flex-wrap: wrap;
+}
+
+.stat-card {
+  flex: 1;
+  min-width: 200px;
+  padding: 30px;
+  border-radius: 16px;
+  background: var(--card-bg);
+  border: 1px solid var(--border-color);
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.stat-card:hover {
+  transform: translateY(-4px);
+}
+
+.stat-card h3 {
+  margin-bottom: 15px;
+  color: var(--text-secondary);
+}
+
+.stat-card p {
+  font-size: 36px;
+  font-weight: bold;
+}
+
+/* Severity Colors */
+
+.critical { color: var(--critical); }
+.high { color: var(--high); }
+.medium { color: var(--medium); }
+.low { color: var(--low); }
+
+/* ========================= */
+/* TABLE SECTION */
+/* ========================= */
+
+.scan-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--card-bg);
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid var(--border-color);
+}
+
+.scan-table th,
+.scan-table td {
+  padding: 16px;
+  text-align: left;
+}
+
+.scan-table th {
+  background: var(--bg-secondary);
+  color: var(--text-secondary);
+}
+
+.scan-table tr {
+  border-bottom: 1px solid var(--border-color);
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.scan-table tr:hover {
+  background: var(--bg-secondary);
+}
+
+/* ========================= */
+/* STATUS BADGES */
+/* ========================= */
+
+.status {
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.status.completed {
+  background: rgba(34, 197, 94, 0.15);
+  color: var(--low);
+}
+
+.status.running {
+  background: rgba(249, 115, 22, 0.15);
+  color: var(--high);
+}
+
+.status.failed {
+  background: rgba(239, 68, 68, 0.15);
+  color: var(--critical);
+}

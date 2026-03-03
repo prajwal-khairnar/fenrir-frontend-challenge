@@ -1,0 +1,35 @@
+.scan-details {
+  padding: 40px;
+  color: white;
+}
+
+.scan-details h1 {
+  font-size: 36px;
+  margin-bottom: 30px;
+}
+
+.details-card {
+  background: #0f1a2e;
+  padding: 30px;
+  border-radius: 16px;
+  border: 1px solid #1f2d4d;
+  margin-bottom: 30px;
+}
+
+.details-card p {
+  margin-bottom: 10px;
+  font-size: 16px;
+}
+
+.back-btn {
+  padding: 10px 20px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.back-btn:hover {
+  background: #1d4ed8;
+}
